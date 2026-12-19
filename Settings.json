@@ -1,0 +1,31 @@
+{
+    "PreloadList": [
+        "XSplit.Gamecaster.exe",
+        "CareCenter.exe",
+        "KillerNetworkManagerlauncher.exe",
+        "KillerControlCenter.exe",
+        "KillerIntelligenceCenter.exe",
+        "Tobii.EyeX.Tray.exe",
+        "NVIDIA GeForce Experience.exe",
+        "PDR.exe",
+        "DtsInc.DtsXUltra.exe",
+        "DTSSoundUnbound2.exe",
+        "SpatialLabs Experience Center.exe"
+    ],
+	"ACDCModeSet":true,
+	"ModeSwitchKey":true,
+	"DisplayPort":"full",
+	"Lighting":{
+        "keyboard":true,
+        "keyboard_device":"Helios_EQE",
+        "magkey":false,
+        "lightbar":false,
+        "lightbar_rear":false,
+        "logo":false,
+        "eclogo":true,
+        "interactive":false
+    },
+	"boot_animation_sound":true,
+	"windowsMenuKey":false,
+	"TrueHarmony":false
+}
