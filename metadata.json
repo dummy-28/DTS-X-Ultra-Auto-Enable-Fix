@@ -1,6 +1,0 @@
-{
-  "name": "predator-phn16-72-dtsx-fix",
-  "description": "Configuration files and PowerShell script to stop PredatorSense from auto-enabling DTS:X Ultra on Acer Predator PHN16-72.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
