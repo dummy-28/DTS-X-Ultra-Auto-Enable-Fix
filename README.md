@@ -11,8 +11,9 @@ Prevents **PredatorSense (`5.0.1463.0`)** from automatically turning **DTS:X Ult
 ## The Fix
 Change one line in `C:\ProgramData\OEM\PredatorSense\Models\Predator PHN16-72\Settings.json`:
 
-```json
-"TrueHarmony":true  →  "TrueHarmony":false
+```diff
+- "TrueHarmony":true
++ "TrueHarmony":false
 ```
 
 - **Zero audio-driver changes:** `DtsApo4Service`, `RtkAudioUniversalService`, `AASSvc`, and Realtek/DTS APOs remain untouched and running.
